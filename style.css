@@ -1,0 +1,15 @@
+.container {
+    display:flex;
+    justify-content: space-aaround;
+    margin-top: 15px
+    gap: 10px;
+}
+
+.item{
+    text-align: center;
+    color: white
+}
+
+.azul{background: #00274D}
+.vermelho {background: #E8505B}
+
